@@ -1,7 +1,7 @@
 import streamlit as st
 import tensorflow as tf
 import numpy as np
-
+#movies recommending apps
 st.set_page_config(page_title="Movie Recommendation AI", page_icon="🎬")
 
 st.title("🎬 AI Movie Recommendation System")
